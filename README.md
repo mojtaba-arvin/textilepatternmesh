@@ -1,4 +1,28 @@
-# GitHub Repository Bootstrap
+# TextilePatternMesh
+
+**Status: candidate — product readiness is deferred.**
+
+TextilePatternMesh is a proposed textile-design productivity studio combining rapid design-option exploration, digital recreation of Iranian motifs, inspiration discovery, and management/retrieval of reusable textile-design assets. Production-ready export is a future goal only after target textile categories, manufacturing constraints, and output formats are validated.
+
+This repository is a prepared engineering foundation only. It does not generate textile patterns, recreate historical motifs, validate manufacturability, or produce production-ready machine files. No textile category, manufacturing partner, design corpus, rights catalogue, or production export pipeline is connected.
+
+## Product readiness boundary
+
+Product implementation remains deferred until the project has:
+- A named accountable owner and a validated first buyer, designer workflow, and textile category.
+- Defined design artifacts, repeat/tiling behavior, weave/print constraints, color systems, resolution, and target production file formats.
+- Verified compatibility with actual manufacturing workflows and acceptance by qualified production partners.
+- Clear rights/provenance for historical motifs, source imagery, designer contributions, generated derivatives, and reference datasets; do not assume cultural heritage imagery is automatically free of rights or restrictions.
+- Designer control, editability, version history, attribution, originality checks, and a process for reviewing similarity/infringement risk.
+- Permissioned evaluation assets, measurable design-quality/originality criteria, manufacturability checks, and reproducible export tests.
+- Privacy and data rights for customer designs and commercially sensitive collections.
+- Evidence of non-overlap with vision and commerce-catalog capabilities, plus an approved distribution/support/naming strategy.
+
+**Naming status:** TextilePatternMesh is provisional and not legally or commercially cleared.
+
+Do not claim production readiness, motif ownership, legal clearance, originality guarantees, or manufacturing compatibility without evidence. No design generation, rights validation, or production export is implemented or verified.
+
+---
 
 [GitHub Repository Bootstrap — repository template for AI agent pending-work recovery](https://mojtaba-arvin.github.io/github-repository-bootstrap/)
 
